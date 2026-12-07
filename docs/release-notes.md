@@ -6,6 +6,19 @@ hide:
 
 # 📌 Release Notes
 
+## v3.2.2-261207 (2026-12-07)
+
+<!-- Release notes generated using configuration in .github/release.yml at v3.2.2-261207 -->
+
+## What's Changed
+### 🐛 Fixes
+* chore(deps): bump https://github.com/igorshubovych/markdownlint-cli from v0.50.0 to 0.50.1 by @dependabot[bot] in https://github.com/bybatkhuu/sidecar-certbot/pull/84
+### 👷 CI/CD
+* Bump markdownlint-cli to v0.50.1 and improve CI workflow by @bybatkhuu in https://github.com/bybatkhuu/sidecar-certbot/pull/85
+
+
+**Full Changelog**: https://github.com/bybatkhuu/sidecar-certbot/compare/v3.2.1-261121...v3.2.2-261207
+
 ## v3.2.1-261121 (2026-11-21)
 
 <!-- Release notes generated using configuration in .github/release.yml at v3.2.1-261121 -->
