@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-ARG BASE_IMAGE=python:3.14.8-slim-trixie
+ARG BASE_IMAGE=python:3.14-slim-trixie
 
 
 # Here is the production image
