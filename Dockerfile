@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-ARG BASE_IMAGE=python:3.14.8-slim-trixie
+ARG BASE_IMAGE=python:3.14-slim-trixie
 
 
 # Here is the production image
@@ -71,7 +71,7 @@ COPY --chown=root:root --chmod=770 ./scripts/docker/*.sh /usr/local/bin/
 
 VOLUME ["/etc/letsencrypt"]
 
-HEALTHCHECK --start-period=30s --start-interval=1s --interval=5m --timeout=5s --retries=5 \
+HEALTHCHECK --start-period=1m --start-interval=1s --interval=2m --timeout=5s --retries=5 \
 	CMD pgrep -x cron || exit 1
 
 ENTRYPOINT ["docker-entrypoint.sh"]
